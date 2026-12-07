@@ -8,6 +8,7 @@
 | Avaliação de recuperação e fidelidade | Inicial | Seis perguntas de teste do limiar e inspeção manual de casos |
 | Testes automatizados | Cinco passaram localmente | `python -m unittest discover -v` |
 | GitHub Actions | Workflow definido | Confirmar execução após publicar |
-| Revisão a partir de checkout limpo | Pendente | Verificar dependências, instruções e arquivos incluídos |
+| Revisão em cópia limpa do código versionado | Verificada para testes, preparação e TF-IDF | Exportação Git sem artefatos locais, cinco testes aprovados, regeneração de 40.950 documentos e consulta lexical |
+| Histórico Git local | Criado | `main` com preparação e TF-IDF, `feat/rag-and-validation` com RAG e validação |
 | GitHub público | Pendente | Conferir histórico, branches, PRs e acesso público após publicação |
 | Vídeo de até sete minutos | Roteiro pronto | Gravar, conferir duração e disponibilizar o vídeo |
