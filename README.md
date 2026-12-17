@@ -79,7 +79,3 @@ Pergunta → filtros de nota e data, quando solicitados → recuperação por em
 Comparar a recuperação semântica com TF-IDF antes de escolher a estratégia final. Ajustar o limiar de relevância em perguntas de desenvolvimento e reservar outro conjunto para medir a recuperação, a fidelidade por afirmação e a abstenção em perguntas sem suporte. Verificar se cada citação está entre os documentos recuperados e anotar se ela sustenta a afirmação correspondente.
 
 Para perguntas sobre frequência, definir o universo e contar ocorrências nesse universo. Comentários recuperados para uma pergunta servem como evidência qualitativa e não fornecem a prevalência na base.
-
-## Entrega
-
-O repositório público deve trazer código, instruções de reprodução, decisões de arquitetura e exemplos reais. O vídeo de até sete minutos deve demonstrar a recuperação, as citações e um caso de abstenção. Na revisão final, incluir testes, CI, histórico de desenvolvimento e evidências da execução real.
