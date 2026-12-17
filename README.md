@@ -72,7 +72,7 @@ python -X utf8 smoke_pilot.py
 
 Com limiar de 0,55, a pergunta sobre atrasos recuperou seis avaliações com notas até 2 e gerou uma afirmação citada sobre atraso. A inspeção encontrou relatos diretos de prazo descumprido e relatos de não recebimento. A pergunta sobre a órbita de Netuno não encontrou avaliações acima do limiar e retornou abstenção. O piloto cobre dois casos e ainda requer avaliação de relevância e fidelidade em um conjunto independente.
 
-Pergunta → filtros de nota e data, quando solicitados → recuperação por embeddings → seleção de comentários → contexto com identificadores → resposta com citações ou abstenção.
+Pergunta → filtro opcional por nota (`--max-score`) → recuperação por embeddings → seleção de comentários → contexto com identificadores → resposta com citações ou abstenção.
 
 Comparar a recuperação semântica com TF-IDF antes de escolher a estratégia final. Ajustar o limiar de relevância em perguntas de desenvolvimento e reservar outro conjunto para medir a recuperação, a fidelidade por afirmação e a abstenção em perguntas sem suporte. Verificar se cada citação está entre os documentos recuperados e anotar se ela sustenta a afirmação correspondente.
 
