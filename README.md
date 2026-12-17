@@ -1,5 +1,12 @@
 # Voice of Customer Intelligence com RAG
 
+## Apresentação da entrega
+
+- [Vídeo da demonstração (MP4, 5min44s)](output/presentation/Tech%20Challenge%20Fase%204%20-%20Willian%20Sch%C3%B6n%20Lopes.mp4)
+- [Slides da apresentação (PowerPoint)](output/presentation/Voice%20of%20Customer%20-%20Tech%20Challenge%20Fase%204.pptx)
+
+Se o GitHub não reproduzir o vídeo na página, use a opção de download do arquivo.
+
 Tech Challenge da Fase 4. O objetivo é investigar elogios e reclamações nas avaliações da Olist e mostrar quais comentários sustentam cada resposta.
 
 ## Preparação das avaliações
